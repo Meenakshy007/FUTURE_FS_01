@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .custom-glow {
+    box-shadow: 0 0 40px rgba(20, 184, 166, 0.08);
+  }
+  .card-highlight {
+    box-shadow: 0 0 25px rgba(20, 184, 166, 0.15);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #031316;
+}
